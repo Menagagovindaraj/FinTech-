@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fintech Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">F</span>
+          <div>
+            <h1>Fintra</h1>
+            <p>Fintech Analytics</p>
+          </div>
+        </div>
+        <nav>
+          <a class="active" href="#overview">Overview</a>
+          <a href="#wallet">Wallet</a>
+          <a href="#investments">Investments</a>
+          <a href="#transactions">Transactions</a>
+          <a href="#insights">Insights</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h2>Fintech Dashboard</h2>
+            <p>Real-time insights for your financial operations.</p>
+          </div>
+          <div class="profile">
+            <div class="profile-badge">JR</div>
+            <div>
+              <span>Jordan Reed</span>
+              <small>Finance Lead</small>
+            </div>
+          </div>
+        </header>
+
+        <section class="grid grid-4 card-row" id="overview">
+          <article class="card">
+            <p>Net Balance</p>
+            <h3>$72,450.80</h3>
+            <span class="pill positive">+8.4%</span>
+          </article>
+          <article class="card">
+            <p>Monthly Revenue</p>
+            <h3>$18,220</h3>
+            <span class="pill positive">+12.3%</span>
+          </article>
+          <article class="card">
+            <p>Active Accounts</p>
+            <h3>1,032</h3>
+            <span class="pill neutral">Stable</span>
+          </article>
+          <article class="card">
+            <p>Risk Score</p>
+            <h3>24 / 100</h3>
+            <span class="pill warning">Low</span>
+          </article>
+        </section>
+
+        <section class="grid grid-3 layout-split">
+          <article class="panel chart-panel">
+            <div class="panel-header">
+              <h3>Revenue Trend</h3>
+              <span>6 months</span>
+            </div>
+            <canvas id="revenueChart"></canvas>
+          </article>
+
+          <article class="panel chart-panel">
+            <div class="panel-header">
+              <h3>Portfolio Allocation</h3>
+              <span>By asset class</span>
+            </div>
+            <canvas id="allocationChart"></canvas>
+          </article>
+
+          <article class="panel activity-panel" id="transactions">
+            <div class="panel-header">
+              <h3>Recent Transactions</h3>
+              <span>Latest 5</span>
+            </div>
+            <table>
+              <thead>
+                <tr><th>Account</th><th>Type</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Checking</td><td>Deposit</td><td>+$5,200</td><td class="status success">Completed</td></tr>
+                <tr><td>Savings</td><td>Transfer</td><td>-$1,200</td><td class="status neutral">Pending</td></tr>
+                <tr><td>Invest.</td><td>Buy</td><td>-$8,000</td><td class="status success">Completed</td></tr>
+                <tr><td>Credit</td><td>Payment</td><td>-$450</td><td class="status success">Completed</td></tr>
+                <tr><td>Rewards</td><td>Cashback</td><td>+$320</td><td class="status success">Completed</td></tr>
+              </tbody>
+            </table>
+          </article>
+        </section>
+
+        <section class="grid grid-2 layout-split insights" id="insights">
+          <article class="panel stats-panel">
+            <div class="panel-header">
+              <h3>Performance Metrics</h3>
+              <span>Quarterly</span>
+            </div>
+            <div class="stats-grid">
+              <div class="metric">
+                <h4>Cost Savings</h4>
+                <p>$4,120</p>
+              </div>
+              <div class="metric">
+                <h4>Churn Rate</h4>
+                <p>3.4%</p>
+              </div>
+              <div class="metric">
+                <h4>Approval Rate</h4>
+                <p>89%</p>
+              </div>
+              <div class="metric">
+                <h4>Late Payments</h4>
+                <p>12</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel insights-panel">
+            <div class="panel-header">
+              <h3>Actionable Insights</h3>
+              <span>AI-driven</span>
+            </div>
+            <ul>
+              <li>Merchant fees down 6.2% via negotiation.</li>
+              <li>Recommend increasing high-yield savings allocation.</li>
+              <li>Focus on digital onboarding to improve approval.</li>
+              <li>Monitor risk signals in emerging markets portfolio.</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
